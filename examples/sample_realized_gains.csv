@@ -1,0 +1,17 @@
+Realized Gains/Loss Report
+Period: 10/01/25 - 10/31/25
+Account: 12345678
+
+Symbol,Name,Closed Date,Quantity,Closing Price,Proceeds,Cost Basis,Total Gain/Loss ($),Wash Sale,Disallowed Loss
+BE,BookingHoldings Inc,10/29/25,15,19.99,29985.00,22575.00,7410.00,N,0.00
+BE,BookingHoldings Inc,10/15/25,2800,132.50,371000.00,185582.34,185417.66,N,0.00
+AAPL,Apple Inc,10/25/25,100,175.00,17500.00,18000.00,-500.00,N,0.00
+TSLA,Tesla Inc,10/20/25,50,250.00,12500.00,13000.00,-500.00,Y,-500.00
+NVDA,NVIDIA Corp,10/18/25,200,450.00,90000.00,85000.00,5000.00,N,0.00
+BE,BookingHoldings Call Option,10/30/25,-10,16.10,16100.00,15884.00,216.00,W,-8530.43
+
+Summary:
+Total Gains,197543.66
+Total Losses,-1000.00
+Net Gain/Loss,196543.66
+Wash Sale Disallowed,-9030.43

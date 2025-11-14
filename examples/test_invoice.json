@@ -1,0 +1,373 @@
+{
+  "client_info": {
+    "name": "Test Client",
+    "account_number": "12345678",
+    "invoice_period": {
+      "start": "10/05/25",
+      "end": "11/03/25"
+    }
+  },
+  "account_performance": {
+    "beginning_value": 2000000.0,
+    "ending_value": null,
+    "capital_deployed": null,
+    "investment_growth": null,
+    "return_percent": null
+  },
+  "trading_performance": {
+    "total_realized_gains": 0.0,
+    "baseline_share_appreciation": 0.0,
+    "adjusted_realized_gains": 0.0,
+    "win_rate": null,
+    "total_deployed_capital": 0.0
+  },
+  "executed_trades": {
+    "singles": [],
+    "spreads": [],
+    "stocks": []
+  },
+  "current_positions": {
+    "equities": [],
+    "options": [],
+    "other": [
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      },
+      {
+        "type": "other",
+        "symbol": "",
+        "description": "",
+        "quantity": 0.0,
+        "price": 0.0,
+        "market_value": 0.0,
+        "cost_basis": 0.0,
+        "gain_loss": 0.0
+      }
+    ]
+  },
+  "realized_positions": [
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    },
+    {
+      "symbol": "",
+      "name": "",
+      "closed_date": "",
+      "quantity": 0.0,
+      "closing_price": 0.0,
+      "proceeds": 0.0,
+      "cost_basis": 0.0,
+      "total_gain_loss": 0.0,
+      "is_wash_sale": false,
+      "disallowed_loss": 0.0
+    }
+  ],
+  "fee_calculations": {
+    "management_fees": {
+      "stock_management_fee": {
+        "rate": 0.0063,
+        "rate_monthly": 0.000525,
+        "stock_position_value": 0,
+        "amount": 0.0
+      },
+      "trading_activity_fee": {
+        "rate": 0.000525,
+        "deployed_capital": 0.0,
+        "amount": 0.0
+      }
+    },
+    "opening_fees": {
+      "singles": {
+        "rate": 0.025,
+        "trades": [],
+        "total_premium": 0.0,
+        "amount": 0.0
+      },
+      "spreads": {
+        "rate_per_contract": 2.5,
+        "trades": [],
+        "total_contracts": 0,
+        "amount": 0.0
+      },
+      "subtotal": 0.0
+    },
+    "performance_fee": {
+      "rate": 0.1,
+      "adjusted_gains": 0.0,
+      "amount": 0.0
+    },
+    "total_fees": 0.0
+  },
+  "comparisons": {
+    "industry_standard_2_and_20": {
+      "management_fee": null,
+      "performance_fee": null,
+      "total": null
+    },
+    "savings": {
+      "amount": null,
+      "percent": null
+    },
+    "margin_cost_alternative": {
+      "rate": 0.12,
+      "deployed_capital": null,
+      "cost": null,
+      "savings_vs_margin": null
+    }
+  },
+  "baseline_adjustment": {
+    "baseline_shares": 2800,
+    "methodology": "FIFO - First shares sold assumed to be baseline shares",
+    "excluded_gains": 0.0
+  }
+}

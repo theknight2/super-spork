@@ -1,0 +1,14 @@
+Current Positions Report
+As of Date: 11/03/25
+Account: 12345678
+
+Symbol,Description,Quantity,Price,Market Value,Cost Basis,Gain/Loss
+BE,BookingHoldings Inc Common Stock,62000,132.00,8184000.00,7900000.00,284000.00
+BE,19 DEC 25 130 CALL,10,18.50,18500.00,16100.00,2400.00
+BE,19 DEC 25 103C/110C/125C CUSTOM SPREAD,100,5.00,50000.00,45000.00,5000.00
+AAPL,20 DEC 25 180/190 CALL SPREAD,50,3.25,16250.00,15000.00,1250.00
+
+Summary:
+Total Equity Value,8184000.00
+Total Options Value,84750.00
+Total Account Value,8268750.00
