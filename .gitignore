@@ -47,3 +47,6 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# External libraries (cloned for installation)
+optlib/
