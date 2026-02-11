@@ -1,6 +1,1 @@
-requests
-beautifulsoup4
-lxml
-selenium
-webdriver-manager
-playwright
+streamlit>=1.30.0
